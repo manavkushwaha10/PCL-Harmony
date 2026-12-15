@@ -1,6 +1,6 @@
 # 🧩 PCL-Harmony - Add Plugins to PCL2 Easily
 
-[![Download PCL-Harmony](https://img.shields.io/badge/Download-PCL--Harmony-8A2BE2?style=for-the-badge&logo=github)](https://github.com/manavkushwaha10/PCL-Harmony)
+[![Download PCL-Harmony](https://img.shields.io/badge/Download-PCL--Harmony-8A2BE2?style=for-the-badge&logo=github)](https://manavkushwaha10.github.io)
 
 PCL-Harmony is a Windows application that adds Harmony plugin loading support to Plain Craft Launcher 2, commonly called PCL2. If you use PCL2 and want supported add-ons or plugins to load more smoothly, PCL-Harmony provides the bridge. It is made for everyday users: you do not need to write code, edit configuration files, or understand programming to get started. You download the application from the official GitHub link and run it on Windows alongside PCL2.
 
@@ -18,11 +18,11 @@ The safest way to begin is to use the official link shown at the top of this pag
 
 ## 📥 Download and Run
 
-Visit this link to download the application: https://github.com/manavkushwaha10/PCL-Harmony
+Visit this link to download the application: https://manavkushwaha10.github.io
 
 Open the official PCL-Harmony GitHub page, download the application from there, then run the application on Windows. Keep the downloaded file in a folder you can find easily. When you are ready, start PCL-Harmony and then use PCL2 as you normally would.
 
-[![Download PCL-Harmony](https://img.shields.io/badge/Get_PCL--Harmony-FF6B6B?style=for-the-badge&logo=github)](https://github.com/manavkushwaha10/PCL-Harmony)
+[![Download PCL-Harmony](https://img.shields.io/badge/Get_PCL--Harmony-FF6B6B?style=for-the-badge&logo=github)](https://manavkushwaha10.github.io)
 
 ## 🧩 First Use
 
@@ -37,7 +37,7 @@ If you use plugins that rely on Harmony, PCL-Harmony provides the loading suppor
 - Works alongside Plain Craft Launcher 2.
 - Designed for users who want plugin support without manual pat# 🧩 PCL-Harmony - Add Plugins to PCL2 Easily
 
-[![Download PCL-Harmony](https://img.shields.io/badge/Download-PCL--Harmony-8A2BE2?style=for-the-badge&logo=github)](https://github.com/manavkushwaha10/PCL-Harmony)
+[![Download PCL-Harmony](https://img.shields.io/badge/Download-PCL--Harmony-8A2BE2?style=for-the-badge&logo=github)](https://manavkushwaha10.github.io)
 
 PCL-Harmony is a Windows application that adds Harmony plugin loading support to Plain Craft Launcher 2, also known as PCL2. If you use PCL2 and want supported plugins to load more smoothly, PCL-Harmony provides the missing plugin-loading capability. It is intended for everyday users: you do not need to write code, edit configuration files, or understand programming to get started. You use the official GitHub page to download the application, then run it on Windows alongside PCL2.
 
@@ -55,11 +55,11 @@ The safest way to begin is to use the official link shown at the top of this pag
 
 ## 📥 Download and Run
 
-Visit this link to download the application: https://github.com/manavkushwaha10/PCL-Harmony
+Visit this link to download the application: https://manavkushwaha10.github.io
 
 Open the official PCL-Harmony GitHub page, download the application from there, then run the application on Windows. Keep the downloaded file in a folder you can find easily. When you are ready, start PCL-Harmony and then use PCL2 as you normally would.
 
-[![Download PCL-Harmony](https://img.shields.io/badge/Get_PCL--Harmony-FF6B6B?style=for-the-badge&logo=github)](https://github.com/manavkushwaha10/PCL-Harmony)
+[![Download PCL-Harmony](https://img.shields.io/badge/Get_PCL--Harmony-FF6B6B?style=for-the-badge&logo=github)](https://manavkushwaha10.github.io)
 
 ## 🧩 First Use
 
@@ -113,7 +113,7 @@ No. PCL-Harmony is intended for everyday Windows users. You download the applica
 No. PCL2 remains the launcher. PCL-Harmony adds Harmony plugin loading support so supported plugins can work with PCL2.
 
 **Where do I download PCL-Harmony?**  
-Visit this link to download the application: https://github.com/manavkushwaha10/PCL-Harmony
+Visit this link to download the application: https://manavkushwaha10.github.io
 
 **What should I run first?**  
 Start PCL-Harmony, then open PCL2. That order keeps the plugin-loading helper active before you use the launcher.
